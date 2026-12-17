@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payload | Payroll Management System</title>
+  <meta name="description" content="Payload: a working payroll system prototype built in Python, based on a CS 100 team project at Illinois Institute of Technology.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== Top bar ===== -->
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a href="#" class="logo">Payload</a>
+      <nav>
+        <a href="#features">Features</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#demo">Demo</a>
+        <a href="#credits">Credits</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div class="hero-text">
+        <p class="eyebrow">Python · Tkinter · Working prototype</p>
+        <h1>Payload</h1>
+        <p class="tagline">Every payment, delivered accurately and on time.</p>
+        <p class="intro">
+          A payroll management system for a third-party service provider that pays the employees
+          of many client companies. It imports each client's project data, calculates salary,
+          bonus and tax, lets clients approve bonuses, and creates payslips and a bank file.
+        </p>
+        <div class="buttons">
+          <!-- Replace YOUR-GITHUB-USERNAME with your GitHub username -->
+          <a class="btn btn-blue" href="https://github.com/YOUR-GITHUB-USERNAME/payload-payroll">View code on GitHub</a>
+          <a class="btn btn-yellow" href="#demo">Watch the demo</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="images/screenshot-run-payroll.png" alt="Payload Run Payroll screen">
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Numbers ===== -->
+  <section class="wrap stats">
+    <div class="stat"><span>3</span>user roles</div>
+    <div class="stat"><span>14</span>project deliverables behind the design</div>
+    <div class="stat"><span>10</span>test cases from our V&amp;V plan</div>
+    <div class="stat"><span>0</span>extra libraries needed</div>
+  </section>
+
+  <!-- ===== How it works ===== -->
+  <section class="wrap section">
+    <h2>How one payroll cycle works</h2>
+    <div class="flow">
+      <div class="step"><b>1</b>Import client data</div>
+      <div class="arrow">→</div>
+      <div class="step"><b>2</b>Calculate salary, bonus &amp; tax</div>
+      <div class="arrow">→</div>
+      <div class="step"><b>3</b>Client approves bonuses</div>
+      <div class="arrow">→</div>
+      <div class="step step-last"><b>4</b>Payslips &amp; bank file</div>
+    </div>
+  </section>
+
+  <!-- ===== Features ===== -->
+  <section id="features" class="band">
+    <div class="wrap section">
+      <h2>Key features</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Secure login</h3>
+          <p>Password login for everyone, an OTP for staff roles, and the account locks after 5 wrong attempts.</p>
+        </div>
+        <div class="card">
+          <h3>Role-based access</h3>
+          <p>Payroll officers, client representatives and employees each see only their own screens and data.</p>
+        </div>
+        <div class="card">
+          <h3>Client data import</h3>
+          <p>Imports CSV files and checks every row. Wrong files are stopped, with a clear error log.</p>
+        </div>
+        <div class="card">
+          <h3>Accurate pay calculation</h3>
+          <p>Leave deductions, extra hours, bonuses, Provident Fund and tax are worked out for every employee.</p>
+        </div>
+        <div class="card">
+          <h3>Bonus rules &amp; approvals</h3>
+          <p>Clients set their own bonus rules and approve each bonus, with warnings for unusually high amounts.</p>
+        </div>
+        <div class="card">
+          <h3>Payslips &amp; bank file</h3>
+          <p>Downloadable payslips and a bank transfer file whose total matches the sum of all net pay.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Screenshots ===== -->
+  <section id="screenshots" class="wrap section">
+    <h2>Screenshots</h2>
+    <div class="gallery">
+      <figure><img src="images/screenshot-login.png" alt="Login screen"><figcaption>Login with demo accounts</figcaption></figure>
+      <figure><img src="images/screenshot-run-payroll.png" alt="Run payroll screen"><figcaption>Payroll calculated for every employee</figcaption></figure>
+      <figure><img src="images/screenshot-approvals.png" alt="Bonus approvals screen"><figcaption>Client approves bonuses, with a warning for unusual ones</figcaption></figure>
+      <figure><img src="images/screenshot-payslip.png" alt="Employee payslip"><figcaption>Employee payslip with full breakdown</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- ===== Demo video ===== -->
+  <section id="demo" class="band">
+    <div class="wrap section">
+      <h2>Demo video</h2>
+      <div class="video">
+        <!-- Replace YOUR_VIDEO_ID with the ID from your YouTube link
+             (for https://youtu.be/abc123XYZ the ID is abc123XYZ) -->
+        <iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"
+                title="Payload demo video" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Built with ===== -->
+  <section class="wrap section">
+    <h2>Built with</h2>
+    <div class="tags">
+      <span>Python 3</span><span>Tkinter</span><span>CSV</span><span>JSON</span>
+    </div>
+    <p class="note">The tax rules are simplified for learning purposes. All names and companies in the sample data are fictional.</p>
+  </section>
+
+  <!-- ===== Credits ===== -->
+  <footer id="credits" class="footer">
+    <div class="wrap">
+      <p class="footer-title">Payload</p>
+      <p>Based on our team project for <b>CS 100: Introduction to the Profession</b> at
+         <b>Illinois Institute of Technology</b> (Mumbai), Fall 2026.</p>
+      <p>Prototype developed by <b>Ankur Kulkarni</b> · Project designed with teammate <b>Cheickna Traore</b></p>
+      <p><a href="https://github.com/YOUR-GITHUB-USERNAME/payload-payroll">Source code on GitHub</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>
