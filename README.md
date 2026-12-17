@@ -14,11 +14,11 @@ The name comes from aviation: an aircraft's *payload* is everything it safely ca
 
 | Login | Run Payroll |
 |---|---|
-| ![Login](docs/images/screenshot-login.png) | ![Run Payroll](docs/images/screenshot-run-payroll.png) |
+| ![Login](screenshot-login.png) | ![Run Payroll](screenshot-run-payroll.png) |
 
 | Bonus Approvals | Employee Payslip |
 |---|---|
-| ![Bonus Approvals](docs/images/screenshot-approvals.png) | ![Payslip](docs/images/screenshot-payslip.png) |
+| ![Bonus Approvals](screenshot-approvals.png) | ![Payslip](screenshot-payslip.png) |
 
 ---
 
@@ -72,11 +72,11 @@ Example: basic ₹40,000 + bonus ₹5,000 − PF ₹4,800 − tax ₹2,000 = **�
 ## How to run it (macOS)
 
 1. Install Python 3 from [python.org/downloads](https://www.python.org/downloads/). It includes Tkinter, so nothing else is needed.
-2. Download this repository (**Code → Download ZIP**) and unzip it.
+2. Download this repository (**Code → Download ZIP**) and unzip it. You get a folder called `payload-main`.
 3. Open **Terminal**, go into the folder and run the app:
 
 ```bash
-cd ~/Downloads/payload-payroll
+cd ~/Downloads/payload-main
 python3 app.py
 ```
 
@@ -95,28 +95,28 @@ Staff accounts show a demo OTP in a pop-up. Click **Load sample data** on the lo
 
 ### Demo flow
 
-1. Log in as **officer** → *Import Client Data* → choose `sample_data/client_data_march.csv`
+1. Log in as **officer** → *Import Client Data* → choose `client_data_march.csv`
 2. *Run Payroll* → **Calculate payroll**
 3. Log out, then log in as **skyline_hr** and **apex_hr** → *Bonus Approvals* → approve the bonuses
 4. Log in as **officer** → *Payslips & Bank File* → **Generate payslips** → view a payslip and save the bank file
 5. Log in as **E101** → *My Payslip* (net salary ₹38,200) → *Breaks & Leaves*
 
-To see the error checks, try importing `sample_data/client_data_with_errors.csv`.
+To see the error checks, try importing `client_data_with_errors.csv`.
 
 ---
 
 ## Project structure
 
-```
-payload-payroll/
-├── app.py              # all the screens (Tkinter graphical interface)
-├── payroll.py          # salary, bonus, tax calculations and CSV checks
-├── storage.py          # saves and loads data (JSON file) + sample data
-├── sample_data/        # client data files for the demo
-│   ├── client_data_march.csv
-│   └── client_data_with_errors.csv
-└── docs/               # project showcase website (GitHub Pages)
-```
+| File | What it does |
+|---|---|
+| `app.py` | All the screens (Tkinter graphical interface) |
+| `payroll.py` | Salary, bonus and tax calculations, and CSV checks |
+| `storage.py` | Saves and loads data (JSON file), plus the sample data |
+| `client_data_march.csv` | Sample client data for the demo |
+| `client_data_with_errors.csv` | Sample file with mistakes, to show the error checks |
+| `index.html`, `style.css`, `screenshot-*.png` | Project showcase website (GitHub Pages) |
+
+**Live website:** https://workwithankurraghukulkarni-crypto.github.io/payload/
 
 ## Built with
 

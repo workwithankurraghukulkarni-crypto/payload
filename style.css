@@ -99,3 +99,8 @@ figcaption { text-align: center; color: var(--grey); font-size: 14px; padding-to
   nav a { margin-left: 12px; font-size: 13px; }
   .arrow { display: none; }
 }
+
+.video-soon { display: flex; align-items: center; justify-content: center; }
+.soon { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+        color: var(--yellow-light); text-align: center; padding: 24px; font-size: 16px; }
+.soon b { color: white; font-size: 26px; margin-bottom: 8px; }

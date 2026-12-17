@@ -488,6 +488,8 @@ def import_page():
 
     def choose_file():
         start_folder = os.path.join(storage.FOLDER, "sample_data")
+        if not os.path.exists(start_folder):
+            start_folder = storage.FOLDER   # the CSV files may sit next to app.py
         path = filedialog.askopenfilename(title="Choose the client data file", initialdir=start_folder,
                                           filetypes=[("CSV files", "*.csv")])
         if not path:
